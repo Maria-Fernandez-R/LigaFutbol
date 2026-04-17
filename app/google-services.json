@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "410100394284",
+    "project_id": "liga-87d73",
+    "storage_bucket": "liga-87d73.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:410100394284:android:a3ee350e3086cfb88b2489",
+        "android_client_info": {
+          "package_name": "com.maria.ligaapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAazcwjcJDK2ryyCxqWlgm4Pc5sSNsRZCk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
